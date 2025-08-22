@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NEO SOUL</title>
+
+  <!-- Fonts e Bootstrap -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- CSS personalizado -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Estilo da logo Neo Soul -->
+  <style>
+.logo-neo-soul {
+    font-family: 'Arial Black', sans-serif;
+    font-size: 2rem;
+    font-weight: bold;
+    letter-spacing: 3px;
+    background: linear-gradient(90deg, #ff6600, #ffcc00);
+    color: transparent; /* necessário para o background-clip funcionar */
+    -webkit-background-clip: text; /* para Chrome, Safari, Edge */
+    background-clip: text; /* fallback moderno */
+    text-transform: uppercase;
+    transition: transform 0.3s ease-in-out;
+}
+
+.logo-neo-soul:hover {
+    transform: scale(1.1);
+}
+
+  </style>
+</head>
+
+<body>
+  <!-- HEADER -->
+  <header class="p-5">
+    <nav class="container d-flex justify-content-between align-items-center flex-wrap">
+
+      <!-- Logo + Texto estilizado -->
+      <div class="d-flex align-items-center">
+        <img src="img/logo.png" class="nav-img me-3" alt="Logo Neo Soul" loading="lazy" height="60">
+        <span class="logo-neo-soul">Neo Soul</span>
+      </div>
+
+      <!-- Menu navegação -->
+      <ul class="nav mt-3 mt-md-0">
+        <li class="nav-item"><a class="nav-link text-dark" href="#inicio">Início</a></li>
+        <li class="nav-item"><a class="nav-link text-dark" href="#galeria">Galeria</a></li>
+        <li class="nav-item"><a class="nav-link text-dark" href="#contato">Contato</a></li>
+      </ul>
+
+      <!-- Menu acessibilidade -->
+      <div id="acessibilidade" class="menu-acessibilidade mt-3 mt-md-0">
+        <button id="botao-acessibilidade" class="btn btn-primary fw-bold rotacao-botao">Acessibilidade</button>
+        <div id="opcoes-acessibilidade" class="opcoes-acessibilidade apresenta-lista">
+          <button id="aumentar-fonte" class="btn btn-primary fw-bold">A+</button>
+          <button id="diminuir-fonte" class="btn btn-primary fw-bold">A-</button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- MAIN -->
+  <main class="container my-5">
+
+    <!-- Seção Início -->
+    <section id="inicio" class="my-5">
+      <div class="inicio-fundo d-flex justify-content-between align-items-center">
+        <div class="esquerda-conteudo">
+          <h1 class="display-4 text-white fst-italic fw-bold">Boas-vindas a</h1>
+          <img src="NeoSoul_white_orange (1).png" class="mb-3" width="563" height="278" alt="Neo Soul Logo" loading="lazy">
+          <a href="#neo-soul" class="btn btn-primary btn-lg botao-inicio fw-semibold">Quero conhecer!</a>
+        </div>
+
+        <img src="cantora.jpg" 
+          alt="" 
+          aria-label="Uma pessoa em frente a um fundo vermelho veste um véu prateado brilhante que cobre a cabeça e os ombros. Nos braços, adereços metálicos em espiral e um grande brinco circular destacam-se. A expressão séria transmite força e uma aura mística." 
+          title="Cantora Izy Castelano - CC0 Domínio Público / Acervo Arquivo Nacional" 
+          class="img-fluid img-inicio" loading="lazy">
+      </div>
+    </section>
+
+    <!-- Seção Neo Soul -->
+    <section id="neo-soul" class="my-5 pt-6 secao-neo-soul">
+      <div class="container d-flex align-items-center">
+        <div class="col-4 d-flex justify-content-center">
+          <img src="images (4).jpeg" class="rounded-pill" alt="Cantora de Neo Soul" width="273" height="331" loading="lazy">
+        </div>
+        <div class="col-8">
+          <h2>O que é o Neo Soul?</h2>
+          <p class="p-2">
+            Neo soul é um subgênero do R&B contemporâneo, fortemente influenciado pela black music dos anos de 1970,
+            principalmente pelo soul, com a incorporação de elementos do jazz, funk, hip hop e, ocasionalmente, house
+            music. Desde 2000, algumas vezes, surgem também influências da música eletrônica. O termo "neo soul" foi
+            cunhado por Kedar Massenburg, da Motown Records, na década de 1990, como uma forma de classificar artistas
+            como D’Angelo, Erykah Badu, India.Arie e Maxwell — todos fortemente enraizados no soul, mas com elementos de
+            outros estilos da black music.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção Galeria -->
+    <section id="galeria">
+      <h2 class="text-center pt-5">Galeria</h2>
+      <div class="container p-3 mt-3 fundo-galeria">
+        <div class="row g-0 justify-content-center">
+          <!-- Fileira 1 -->
+          <div class="col-6 p-1"><img src="images (2).jpeg" class="img-fluid rounded-5" alt="Imagem 1 da galeria" loading="lazy"></div>
+          <div class="col-6 p-1"><img src="images (1).jpeg" class="img-fluid rounded-5" alt="Imagem 2 da galeria" loading="lazy"></div>
+
+          <!-- Fileira 2 -->
+          <div class="col-6 p-1"><img src="Luedji Luna.webp" class="img-fluid rounded-5" alt="Imagem 3 da galeria" loading="lazy"></div>
+          <div class="col-6 p-1"><img src="images (3).jpeg" class="img-fluid rounded-5" alt="Imagem 4 da galeria" loading="lazy"></div>
+
+          <!-- Fileira 3 -->
+          <div class="col-6 p-1"><img src="images 5.jpeg" class="img-fluid rounded-5" alt="Imagem 5 da galeria" loading="lazy"></div>
+          <div class="col-6 p-1"><img src="images (6).jpeg" class="img-fluid rounded-5" alt="Imagem 6 da galeria" loading="lazy"></div>
+
+          <!-- Fileira 4 -->
+          <div class="col-6 p-1"><img src="images (7).jpg" class="img-fluid rounded-5" alt="Imagem 7 da galeria" loading="lazy"></div>
+          <div class="col-6 p-1"><img src="images (8).png" class="img-fluid rounded-5" alt="Imagem 8 da galeria" loading="lazy"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção Contato -->
+    <section id="contato">
+      <div class="container p-5 d-flex justify-content-center">
+        <div class="col-md-8 col-lg-10 rounded-5 formulario">
+          <h2 class="mb-3">Entre em contato</h2>
+          <form>
+            <div class="form-group mb-3">
+              <label for="nome">Nome</label>
+              <input type="text" id="nome" name="nome" class="form-control rounded-3 mt-1" placeholder="Digite seu nome completo">
+            </div>
+            <div class="form-group mb-3">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" class="form-control rounded-3 mt-1" placeholder="Digite seu email">
+            </div>
+            <div class="form-group mb-3">
+              <label for="mensagem">Mensagem</label>
+              <textarea id="mensagem" name="mensagem" class="form-control rounded-4 mt-2" rows="4" placeholder="Escreva sua mensagem"></textarea>
+            </div>
+            <div class="d-grid gap-2">
+              <button type="submit" class="btn btn-primary btn-lg rounded-pill">Enviar mensagem</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+<footer class="text-center p-3 fst-italic">
+        <p>Acesse nossas redes:</p>
+        <i class="bi bi-whatsapp"></i>
+        <i class="bi bi-instagram"></i>
+        <i class="bi bi-tiktok"></i>
+        <p class="mt-3">Desenvolvido por Start by Alura. Projeto fictício sem fins comerciais.</p>
+    </footer>
+    <script src="script.js"></script>
+  
+</body>
+
+</html>
